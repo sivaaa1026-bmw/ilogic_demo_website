@@ -1,0 +1,2 @@
+
+document.addEventListener('DOMContentLoaded',()=>{const form=document.getElementById('contact-form');if(!form)return;form.addEventListener('submit',e=>{e.preventDefault();const status=document.getElementById('form-status');if(!form.reportValidity()){status.textContent='Please check the required fields and email address.';return;}status.textContent='Your details passed frontend validation. Connect a backend or email service to receive this enquiry.';form.reset();});});
